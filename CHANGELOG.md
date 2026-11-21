@@ -1,8 +1,5 @@
 # Changelog
 
-Versions follow major.minor.patch: see the README. Before 2026-11-21 the site used a single number
-(v1 to v6); the versions below were rebuilt from the commit history.
-
 ## 1.1.4 · 2026-10-30
 - "My event" tab colours adapted
 
