@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.2.0 · 2026-11-21
+- Colour themes: Blue, Purple, Teal, Amber and Rose, from the button at the right of the top bar. The game stays dark; the choice applies to every legilly.com site
+
 ## 1.1.4 · 2026-10-30
 - "My event" tab colours adapted
 

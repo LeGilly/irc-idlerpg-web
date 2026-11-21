@@ -1,5 +1,6 @@
 /* IdleRPG Web - IRC client look */
-:root {
+:root,
+:root[data-theme][data-mode] { /* beats theme.css: this game keeps its own dark colours */
   --bg: #0f1216;
   --panel: #161a20;
   --panel-2: #1c2129;
@@ -39,6 +40,7 @@ button, input, select { font: inherit; color: inherit; }
 .brand .hash { color: var(--accent); }
 .brand .version { font-size: 12px; font-weight: 400; color: var(--muted); }
 .topic { color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; flex: 1; min-width: 0; }
+.topbar [data-tp-slot] { margin-left: auto; } /* theme button (theme.js) */
 
 /* layout */
 .layout { flex: 1; display: grid; grid-template-columns: minmax(0, 1fr) 380px; min-height: 0; }
@@ -163,7 +165,40 @@ table { width: 100%; border-collapse: collapse; }
   .side { min-height: 60vh; }
   .topbar { flex-wrap: wrap; gap: 4px 12px; }
   .topic { white-space: normal; flex-basis: 100%; font-size: 12px; }
+  .topbar [data-tp-slot] { order: 1; }
+  .topic { order: 2; }
   .log { padding: 8px 12px; font-size: 13px; }
   .cmd { padding: 8px 12px; }
   .cmd .prompt { display: none; }
+}
+
+/* Colour themes (theme.css, theme.js): the game stays dark; each theme tints the panels slightly and
+   changes the accent. Event colours (--me, --god, --item, --quest, --good, --bad) never change. */
+:root[data-theme="purple"][data-mode] {
+  --bg: #121018;
+  --panel: #1b1822;
+  --panel-2: #221e2c;
+  --line: #322d3f;
+  --accent: #af65fe;
+}
+:root[data-theme="teal"][data-mode] {
+  --bg: #0a1413;
+  --panel: #0e1d1c;
+  --panel-2: #102523;
+  --line: #1c3634;
+  --accent: #00d3c9;
+}
+:root[data-theme="amber"][data-mode] {
+  --bg: #17100b;
+  --panel: #221710;
+  --panel-2: #2b1d14;
+  --line: #3e2c20;
+  --accent: #d77600;
+}
+:root[data-theme="rose"][data-mode] {
+  --bg: #170f12;
+  --panel: #22161b;
+  --panel-2: #2b1b22;
+  --line: #3e2a32;
+  --accent: #ff89c2;
 }
