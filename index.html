@@ -1,24 +1,22 @@
 <!DOCTYPE html>
-<html lang="en" data-tp-dark-only>
+<html lang="en" data-lg-project="idlerpg" data-tp-dark-only>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- Security: only run this site's own code, load nothing from other sites. -->
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://legilly.com; style-src 'self' https://legilly.com; img-src 'self' data:; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="no-referrer">
   <title>IdleRPG Web</title>
   <meta name="description" content="A web remake of the classic IRC IdleRPG: the game that plays itself.">
-  <script src="theme.js?v=1.2.0"></script>
-  <link rel="stylesheet" href="theme.css?v=1.2.0">
-  <link rel="stylesheet" href="style.css?v=1.2.0">
+  <script src="https://legilly.com/shared/site.js"></script>
+  <link rel="stylesheet" href="https://legilly.com/shared/site.css">
+  <link rel="stylesheet" href="style.css?v=1.3.0">
 </head>
 <body>
   <div class="app">
     <header class="topbar">
-      <a class="hub-link" href="/" title="Back to all projects">&larr; LeGilly</a>
-      <div class="brand"><span class="hash">#</span>idlerpg <span class="version" title="Site version">v1.2.0</span></div>
+      <div class="brand"><span class="hash">#</span>idlerpg <span class="version" title="Site version">v1.3.0</span></div>
       <div class="topic" id="topic">Topic: Welcome to IdleRPG Web &mdash; the game that plays itself.</div>
-      <div data-tp-slot></div>
     </header>
 
     <main class="layout">
@@ -101,7 +99,7 @@
           </div>
           <button id="resetBtn" class="btn danger">Delete character&hellip;</button>
           <div class="about">
-            <h3>About &middot; version 1.2.0</h3>
+            <h3>About &middot; version 1.3.0</h3>
             <p>A tribute to the classic <a href="https://idlerpg.net/" target="_blank" rel="noopener">IRC IdleRPG</a>. You do nothing; your hero levels up on their own, finds items, fights and goes on quests. The other adventurers are simulated. Your progress is saved in this browser and keeps going while the page is closed.</p>
           </div>
         </div>
@@ -146,8 +144,8 @@
 
   <div class="loading" id="loading" hidden>Catching up with the realm&hellip;</div>
 
-  <script src="js/data.js?v=1.2.0"></script>
-  <script src="js/engine.js?v=1.2.0"></script>
-  <script src="js/ui.js?v=1.2.0"></script>
+  <script src="js/data.js?v=1.3.0"></script>
+  <script src="js/engine.js?v=1.3.0"></script>
+  <script src="js/ui.js?v=1.3.0"></script>
 </body>
 </html>

@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.3.0 · 2026-11-21
+- Navigation bar at the top: home button to the hub, Games and Tools menus to switch project, and the theme button (replaces the "← LeGilly" link); the theme button moved there from the game's own bar
+
 ## 1.2.0 · 2026-11-21
 - Colour themes: Blue, Purple, Teal, Amber and Rose, from the button at the right of the top bar. The game stays dark; the choice applies to every legilly.com site
 
