@@ -1,6 +1,6 @@
 # IdleRPG Web
 
-**▶ Play: https://legilly.github.io/irc-idlerpg-web/**
+**▶ Play: https://legilly.com/irc-idlerpg-web/**
 
 A browser remake of the classic IRC game [IdleRPG](https://idlerpg.net/): the game that plays itself.
 
