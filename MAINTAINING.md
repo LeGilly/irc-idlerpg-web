@@ -1,9 +1,7 @@
 # Maintaining IdleRPG Web
 
-> **Start with the hub's `MAINTAINING.md`** (repo `LeGilly.github.io`, or
-> https://github.com/LeGilly/LeGilly.github.io/blob/main/MAINTAINING.md): how the owner works, versions and
-> releases, the rules every site follows, and the shared navigation bar and colour themes.
-> This file only covers what's specific to IdleRPG Web.
+> **Start with the hub's [`MAINTAINING.md`](https://github.com/LeGilly/LeGilly.github.io/blob/main/MAINTAINING.md)**
+> (repo `LeGilly.github.io`). This file only covers what's specific to IdleRPG Web.
 
 ## Layout
 
@@ -20,7 +18,6 @@ Published by GitHub Pages from `main` at https://legilly.com/irc-idlerpg-web/.
 
 - Version: `index.html`, three kinds of places: the brand label `vX.Y.Z` (top left), the "About · version X.Y.Z"
   heading in Settings, and every `?v=` (style.css and the three scripts).
-- Windows line endings (CRLF) on the owner's PC.
 
 ## Game rules and numbers (`engine.js`)
 
@@ -36,8 +33,7 @@ Published by GitHub Pages from `main` at https://legilly.com/irc-idlerpg-web/.
 
 ## Constraints
 
-- **Content security policy** (meta tag): `default-src 'none'; script-src 'self' https://legilly.com;
-  style-src 'self' https://legilly.com; img-src 'self' data:`. No inline scripts or styles, no third-party anything.
+- **Content security policy:** the hub's rule, plus `img-src 'self' data:`.
 - The look is deliberately dark and IRC-like. Colors carry meaning: `--me` (you), `--god`, `--item`,
   `--quest`, `--good`/`--bad`; keep those distinct.
 
